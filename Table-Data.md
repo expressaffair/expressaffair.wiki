@@ -16,11 +16,11 @@ is_event_cancelled,
 event_cancellation_reason,
 event_cancelled_date,
 is_event_finished,
-no_of_events
-is_co_ord_available
-third_party_co_ord
-third_party_payment
-is_third_party
+no_of_events,
+is_co_ord_available,
+third_party_co_ord,
+third_party_payment,
+is_third_party,
 
 
 status_lookup - tbl
