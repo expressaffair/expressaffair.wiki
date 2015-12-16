@@ -25,25 +25,25 @@ is_third_party
 
 status_lookup - tbl
 ====================
-id, desciption
+id, desciption,
 
-1- customer booked
-2- coordinator allocated
-3- coordinator approved
-3- processing activity
-4- activity completed
-5- event cancelled
-6- event rejected
-7- event completed
+1- customer booked,
+2- coordinator allocated,
+3- coordinator approved,
+3- processing activity,
+4- activity completed,
+5- event cancelled,
+6- event rejected,
+7- event completed,
 
 
 notification - tbl
 ====================
-id
-name
-desciption
-eventId
-messageTemplate
-subjectTemplate
-notificationRecipients
-isDisabled
+id,
+name,
+desciption,
+eventId,
+messageTemplate,
+subjectTemplate,
+notificationRecipients,
+isDisabled,
